@@ -1,5 +1,5 @@
 [project]
-name = "garch-quant-skills"
+name = "garch-quant-research-skills"
 version = "2.38.0"
 description = "A set of ready to use Agent Skills for research, science, engineering, analysis, finance and writing."
 readme = "README.md"
